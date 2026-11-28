@@ -1,0 +1,14 @@
+{
+  "name": "one-shot-games",
+  "owner": { "name": "Gabe Bouslov" },
+  "metadata": { "description": "One sentence in, a playable browser game out." },
+  "plugins": [
+    {
+      "name": "one-shot-games",
+      "source": "./",
+      "description": "Turn one sentence into a playable, shareable browser game. Ten skills for design, build, asset dressing, playtest, polish, packaging and recording.",
+      "category": "development",
+      "tags": ["games", "threejs", "browser-games"]
+    }
+  ]
+}

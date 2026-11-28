@@ -1,0 +1,10 @@
+{
+  "name": "one-shot-games",
+  "version": "1.0.0",
+  "description": "Turn one sentence into a playable, shareable browser game. Ten skills for design, build, asset dressing, playtest, polish, packaging and recording, with a free sampler of props, materials and skies.",
+  "author": { "name": "Gabe Bouslov" },
+  "homepage": "https://github.com/gbouslov/one-shot-games",
+  "repository": "https://github.com/gbouslov/one-shot-games",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": ["games", "game-dev", "threejs", "webgl", "browser-games", "skills"]
+}
